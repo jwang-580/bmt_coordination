@@ -110,7 +110,7 @@ PROPOSED → (physician approval) → REQUESTED → SCHEDULED → COMPLETED
 | Field | Example Values |
 |---|---|
 | `patient_name` | Jane Doe |
-| `patient_mrn` | 9008723453 |
+| `patient_mrn` | 9001234567 |
 | `donor_type` | matched sibling, MUD, haploidentical, cord blood, auto |
 | `donor_eval_status` | not started, pending, scheduled, completed |
 | `donor_testing_status` | pending, HLA sent, results received |
