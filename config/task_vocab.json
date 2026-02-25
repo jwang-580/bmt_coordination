@@ -1,0 +1,42 @@
+{
+  "owner_roles": [
+    "social_worker",
+    "financial",
+    "pt_ot",
+    "pulmonology",
+    "cardiology",
+    "dentistry",
+    "leukemia_physician",
+    "nephrology",
+    "infectious_disease",
+    "hepatology",
+    "neurology",
+    "nutrition",
+    "donor_coordinator",
+    "coordinator"
+  ],
+  "priorities": [
+    "low",
+    "medium",
+    "high",
+    "urgent"
+  ],
+  "templates": [
+    "Social work consultation",
+    "Financial counseling and insurance authorization",
+    "PT/OT frailty assessment",
+    "Pulmonary function tests (PFT)",
+    "Echocardiogram",
+    "Dental clearance",
+    "Leukemia physician: treatment response",
+    "Cardio-oncology referral",
+    "Nephrology referral",
+    "Pulmonology referral",
+    "Infectious disease referral",
+    "Hepatology referral",
+    "Neurology referral",
+    "Nutrition/dietitian consultation",
+    "Donor preliminary search results",
+    "Final donor chart"
+  ]
+}

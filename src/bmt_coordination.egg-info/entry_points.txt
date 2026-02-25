@@ -1,0 +1,3 @@
+[console_scripts]
+coord-webhook = coordination.webhook.server:main
+coord-worker = coordination.worker:main

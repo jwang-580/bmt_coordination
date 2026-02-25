@@ -1,0 +1,29 @@
+[project]
+name = "bmt_coordination"
+version = "0.1.0"
+description = "Email-native AI task coordination system"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.111.0",
+  "uvicorn>=0.30.0",
+  "requests>=2.31.0",
+  "python-dotenv>=1.0.0",
+  "pypdf>=4.0.0",
+  "pdf2image>=1.17.0",
+  "pytesseract>=0.3.10",
+  "Pillow>=10.0.0",
+]
+
+[project.scripts]
+coord-webhook = "coordination.webhook.server:main"
+coord-worker = "coordination.worker:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
